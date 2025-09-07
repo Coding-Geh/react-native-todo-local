@@ -1,0 +1,32 @@
+export default {
+  common: {
+    add: 'Add',
+    edit: 'Edit',
+    delete: 'Delete',
+    cancel: 'Cancel',
+    save: 'Save',
+    done: 'Done',
+    search: 'Search',
+  },
+  todo: {
+    title: 'My Tasks',
+    addNew: 'Add New Task',
+    placeholder: 'What needs to be done?',
+    empty: 'No tasks yet',
+    emptyDescription: 'Add your first task to get started',
+    completed: 'Completed',
+    pending: 'Pending',
+    markComplete: 'Mark as complete',
+    markIncomplete: 'Mark as incomplete',
+    editTask: 'Edit task',
+    deleteTask: 'Delete task',
+  },
+  settings: {
+    title: 'Settings',
+    theme: 'Theme',
+    language: 'Language',
+    darkMode: 'Dark Mode',
+    lightMode: 'Light Mode',
+    systemMode: 'System',
+  },
+};
